@@ -4,7 +4,7 @@ HoOMe – AI-Powered Smart Rental & Property Management Platform
 
 
 
-An AI-powered rental ecosystem inspired by Airbnb, designed for modern living.
+An AI-powered rental ecosystem  designed for modern living.
 
 
 
