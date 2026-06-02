@@ -1,7 +1,8 @@
 HoOMe – AI-Powered Smart Rental & Property Management Platform
 <div align="center">
+<img width="1024" height="1024" alt="ChatGPT Image Jun 2, 2026, 10_30_41 AM" src="https://github.com/user-attachments/assets/478304f7-483d-4a7d-b151-e1c26fb6a866" />
 
-Find Your Stay, Your Way.
+
 
 An AI-powered rental ecosystem inspired by Airbnb, designed for modern living.
 
